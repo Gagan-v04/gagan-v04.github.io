@@ -30,15 +30,34 @@ const allExperience = [
         title: "Software Engineer",
         company: "ABB",
         url: "https://www.abb.com/global/en",
-        range: "February 2026 – Present",
+        range: "September 2026 – Present",
         bullets: [
-            "Progressed Software Engineering Intern → Associate Software Engineer → Software Engineer (full-time) at ABB India, Bengaluru.",
             "Building an Azure-based enterprise SRE observability platform to monitor multi-product ecosystems — API telemetry, ETL pipelines, database ingestion, edge devices, and Kubernetes/Docker infrastructure (Grafana, Prometheus, Loki).",
             "Owning an Azure-native Agentic AI framework for autonomous vulnerability detection and remediation, including closed-loop auto-healing across a large Azure estate (52 subscriptions, ~16,000 images).",
             "Engineered a Kubernetes MCP Server in AKS exposing 38 read-only tools across 6 production clusters (JWT/MSAL auth), plus a pluggable Node.js proxy VS Code extension for secure multi-cluster visibility — used by DevOps and evaluated by Microsoft cloud architects.",
             "Built conversational observability for Genix Health Hub via an observability MCP server integrated with Grafana, Loki, and Prometheus.",
             "Supporting ABB Genix Marine cloud-edge operations: troubleshooting fleet edge-to-cloud bottlenecks and production messaging issues (Apache ActiveMQ Classic / KahaDB on Azure VMSS).",
             "Contributing to multi-tenant authentication portals, UI automation suites, and Ansible-driven infrastructure configuration and deployment pipelines."
+        ]
+    },
+    {
+        title: "Associate Software Engineer",
+        company: "ABB",
+        url: "https://www.abb.com/global/en",
+        range: "August 2026",
+        bullets: [
+            "Converted from internship to full-time Associate Software Engineer at ABB India, Bengaluru.",
+            "Continued ownership of cloud infrastructure, observability, and agentic tooling workstreams across Azure and Kubernetes."
+        ]
+    },
+    {
+        title: "Software Engineering Intern",
+        company: "ABB",
+        url: "https://www.abb.com/global/en",
+        range: "February 2026 – July 2026",
+        bullets: [
+            "Joined ABB India as a Software Engineering Intern working on cloud infrastructure, industrial IoT platforms, and Azure/Kubernetes tooling.",
+            "Built foundational work for the Kubernetes MCP Server, observability integrations, and Genix Marine edge-to-cloud support that carried into the full-time role."
         ]
     },
     {
