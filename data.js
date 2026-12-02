@@ -2,7 +2,7 @@
 // You can edit the main bio text here
 const aboutData = `
 <p class="font-bold text-2xl text-white leading-relaxed">
-    Hello! I'm Gagan, a Software Engineer focused on building automation and intelligent systems
+    Hello! I'm Gagan, an Associate Software Engineer focused on building automation and intelligent systems
     that <span class="bg-[#FF1A2E] px-2 py-0.5">reduce operational friction at scale</span> —
     from cloud infrastructure and Kubernetes tooling to agent-enabled operations.
 </p>
@@ -12,7 +12,7 @@ const aboutData = `
 </p>
 <div class="brutal-block-red p-5 rotate-[0.5deg]">
     <p class="text-white font-bold text-lg">
-        Currently a Software Engineer at
+        Currently an Associate Software Engineer at
         <a href="https://www.abb.com/global/en" target="_blank" rel="noopener noreferrer"
             class="underline decoration-4 underline-offset-4 hover:bg-white hover:text-black px-1 transition-colors">ABB</a>
         India, working on
@@ -27,11 +27,12 @@ const aboutData = `
 // Add your professional experience here
 const allExperience = [
     {
-        title: "Software Engineer",
+        title: "Associate Software Engineer",
         company: "ABB",
         url: "https://www.abb.com/global/en",
-        range: "September 2026 – Present",
+        range: "August 2026 – Present",
         bullets: [
+            "Converted from Software Intern to full-time Associate Software Engineer at ABB India, Bengaluru.",
             "Building an Azure-based enterprise SRE observability platform to monitor multi-product ecosystems — API telemetry, ETL pipelines, database ingestion, edge devices, and Kubernetes/Docker infrastructure (Grafana, Prometheus, Loki).",
             "Owning an Azure-native Agentic AI framework for autonomous vulnerability detection and remediation, including closed-loop auto-healing across a large Azure estate (52 subscriptions, ~16,000 images).",
             "Engineered a Kubernetes MCP Server in AKS exposing 38 read-only tools across 6 production clusters (JWT/MSAL auth), plus a pluggable Node.js proxy VS Code extension for secure multi-cluster visibility — used by DevOps and evaluated by Microsoft cloud architects.",
@@ -41,23 +42,13 @@ const allExperience = [
         ]
     },
     {
-        title: "Associate Software Engineer",
-        company: "ABB",
-        url: "https://www.abb.com/global/en",
-        range: "August 2026",
-        bullets: [
-            "Converted from internship to full-time Associate Software Engineer at ABB India, Bengaluru.",
-            "Continued ownership of cloud infrastructure, observability, and agentic tooling workstreams across Azure and Kubernetes."
-        ]
-    },
-    {
-        title: "Software Engineering Intern",
+        title: "Software Intern",
         company: "ABB",
         url: "https://www.abb.com/global/en",
         range: "February 2026 – July 2026",
         bullets: [
-            "Joined ABB India as a Software Engineering Intern working on cloud infrastructure, industrial IoT platforms, and Azure/Kubernetes tooling.",
-            "Built foundational work for the Kubernetes MCP Server, observability integrations, and Genix Marine edge-to-cloud support that carried into the full-time role."
+            "Joined ABB India as a Software Intern working on cloud infrastructure, industrial IoT platforms, and Azure/Kubernetes tooling.",
+            "Built foundational work for the Kubernetes MCP Server, observability integrations, and Genix Marine edge-to-cloud support that carried into the Associate role."
         ]
     },
     {
