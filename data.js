@@ -2,24 +2,23 @@
 // You can edit the main bio text here
 const aboutData = `
 <p class="font-bold text-2xl text-white leading-relaxed">
-    Hello! I'm Gagan, a passionate person driven to build automation and intelligent systems.
-    My curiosity isn't just about how things are built—but how we can make them <span
-        class="bg-[#FF1A2E] px-2 py-0.5">think, adapt, and interact</span> with the world
-    autonomously.
+    Hello! I'm Gagan, a Software Engineer focused on building automation and intelligent systems
+    that <span class="bg-[#FF1A2E] px-2 py-0.5">reduce operational friction at scale</span> —
+    from cloud infrastructure and Kubernetes tooling to agent-enabled operations.
 </p>
 <p class="text-gray-300 text-xl leading-relaxed">
-    This drive led me to the intersection of physical systems and artificial intelligence.
-    My work spans building AI Agents and autonomous systems, from high-performance search-and-rescue UAVs
-    to sophisticated industrial cobots.
+    My work spans Azure platform engineering, industrial IoT / maritime edge-to-cloud systems,
+    observability, and security automation, alongside a background in robotics and AI-driven autonomous systems.
 </p>
 <div class="brutal-block-red p-5 rotate-[0.5deg]">
     <p class="text-white font-bold text-lg">
-        Currently a Software Intern at
+        Currently a Software Engineer at
         <a href="https://www.abb.com/global/en" target="_blank" rel="noopener noreferrer"
-            class="underline decoration-4 underline-offset-4 hover:bg-white hover:text-black px-1 transition-colors">ABB</a>, 
-        building multi-agent systems for
-        <strong class="bg-black text-white px-2">Autonomous RCA</strong> and
-        <strong class="bg-black text-white px-2">Edge Production</strong> environments.
+            class="underline decoration-4 underline-offset-4 hover:bg-white hover:text-black px-1 transition-colors">ABB</a>
+        India, working on
+        <strong class="bg-black text-white px-2">Cloud Infrastructure</strong>,
+        <strong class="bg-black text-white px-2">Kubernetes MCP</strong>, and
+        <strong class="bg-black text-white px-2">Azure Security Automation</strong>.
     </p>
 </div>
 `;
@@ -28,13 +27,37 @@ const aboutData = `
 // Add your professional experience here
 const allExperience = [
     {
-        title: "Software Intern",
+        title: "Software Engineer",
         company: "ABB",
         url: "https://www.abb.com/global/en",
-        range: "February 2026 – Present",
+        range: "September 2026 – Present",
         bullets: [
-            "Building a cloud-hosted multi-agent orchestration framework autonomous RCA across edge production environments, significantly accelerating ticket handling and field diagnostic workflows.",
-            "Developing A2A tool-calling over MCP to cross-correlate live state across Kubernetes, Docker, MongoDB, CrateDB, and Azure CosmosDB, surfacing sync drift and data integrity anomalies in real time."
+            "Building an Azure-based enterprise SRE observability platform to monitor multi-product ecosystems — API telemetry, ETL pipelines, database ingestion, edge devices, and Kubernetes/Docker infrastructure (Grafana, Prometheus, Loki).",
+            "Owning an Azure-native Agentic AI framework for autonomous vulnerability detection and remediation, including closed-loop auto-healing across a large Azure estate (52 subscriptions, ~16,000 images).",
+            "Engineered a Kubernetes MCP Server in AKS exposing 38 read-only tools across 6 production clusters (JWT/MSAL auth), plus a pluggable Node.js proxy VS Code extension for secure multi-cluster visibility — used by DevOps and evaluated by Microsoft cloud architects.",
+            "Built conversational observability for Genix Health Hub via an observability MCP server integrated with Grafana, Loki, and Prometheus.",
+            "Supporting ABB Genix Marine cloud-edge operations: troubleshooting fleet edge-to-cloud bottlenecks and production messaging issues (Apache ActiveMQ Classic / KahaDB on Azure VMSS).",
+            "Contributing to multi-tenant authentication portals, UI automation suites, and Ansible-driven infrastructure configuration and deployment pipelines."
+        ]
+    },
+    {
+        title: "Associate Software Engineer",
+        company: "ABB",
+        url: "https://www.abb.com/global/en",
+        range: "August 2026",
+        bullets: [
+            "Converted from internship to full-time Associate Software Engineer at ABB India, Bengaluru.",
+            "Continued ownership of cloud infrastructure, observability, and agentic tooling workstreams across Azure and Kubernetes."
+        ]
+    },
+    {
+        title: "Software Engineering Intern",
+        company: "ABB",
+        url: "https://www.abb.com/global/en",
+        range: "February 2026 – July 2026",
+        bullets: [
+            "Joined ABB India as a Software Engineering Intern working on cloud infrastructure, industrial IoT platforms, and Azure/Kubernetes tooling.",
+            "Built foundational work for the Kubernetes MCP Server, observability integrations, and Genix Marine edge-to-cloud support that carried into the full-time role."
         ]
     },
     {
