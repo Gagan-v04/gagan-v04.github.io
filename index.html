@@ -11,7 +11,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link rel="stylesheet" href="styles.css?v=4">
 </head>
 
 <body class="antialiased overflow-x-hidden selection:bg-red-500 selection:text-white">
@@ -21,8 +21,9 @@
         style="background:#0D0D0D; border-bottom: 4px solid #FF1A2E;">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="index.html"
-                class="text-3xl font-extrabold font-heading tracking-tighter text-white hover:text-[#FF1A2E] transition-colors">
-                GAGAN V<span class="text-[#FF1A2E] text-4xl">.</span>
+                class="font-extrabold font-heading tracking-tighter text-white hover:text-[#FF1A2E] transition-colors whitespace-nowrap"
+                style="font-size: clamp(1.25rem, 5.2vw, 1.875rem);">
+                GAGAN V<span class="text-[#FF1A2E]">.</span>
             </a>
 
             <button id="mobile-nav-toggle" class="md:hidden text-white z-50 p-2 focus:outline-none">
@@ -86,7 +87,7 @@
                         </p>
                     </div>
 
-                    <div class="flex flex-col sm:flex-row gap-5 mt-12 reveal">
+                    <div class="hero-actions flex flex-col sm:flex-row gap-5 mt-12 reveal">
                         <a href="#projects" class="btn-primary text-xl">View My Work</a>
                         <a href="https://github.com/Gagan-v04" target="_blank" rel="noopener noreferrer"
                             class="btn-outline text-xl flex items-center gap-3">
@@ -285,7 +286,38 @@
             // Run reveal AFTER dynamic content is injected
             requestAnimationFrame(() => initializeScrollReveal());
             setupNavbar();
+            fitHeroTitle();
+            requestAnimationFrame(fitHeroTitle);
         });
+
+        // Pixel (and other Android) font-size settings enlarge type after CSS
+        // sizing. Shrink any headline line that would run past the screen.
+        function fitHeroTitle() {
+            const title = document.querySelector('#home .hero-title');
+            if (!title) return;
+            const available = title.clientWidth;
+            if (!available) return;
+            const lines = Array.from(title.querySelectorAll('.hero-line'));
+            lines.forEach((el) => {
+                el.style.transform = 'none';
+                el.style.marginBottom = '0px';
+            });
+            let scale = 1;
+            lines.forEach((el) => {
+                const needed = el.scrollWidth;
+                if (needed > available + 1) scale = Math.min(scale, available / needed);
+            });
+            if (scale < 0.999) {
+                lines.forEach((el) => {
+                    el.style.transformOrigin = 'left top';
+                    el.style.transform = 'scale(' + scale + ')';
+                    el.style.marginBottom = (el.offsetHeight * (scale - 1)) + 'px';
+                });
+            }
+        }
+        window.addEventListener('resize', fitHeroTitle);
+        document.fonts.ready.then(fitHeroTitle);
+        window.addEventListener('load', fitHeroTitle);
 
         function renderAbout() {
             const container = document.getElementById('about-content');

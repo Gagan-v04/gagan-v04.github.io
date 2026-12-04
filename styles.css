@@ -789,7 +789,10 @@ h4,
 /* Hero headline: one word per line, sized so "INTELLIGENT" (~10.65em in Syne 800) fits.
    .glitch-hover is display:inline-block and would otherwise override .hero-line. */
 #home .hero-title {
+    width: 100%;
+    container-type: inline-size;
     font-size: clamp(1.35rem, calc((100vw - 3.25rem) / 11), 5.75rem);
+    font-size: clamp(1.35rem, 8.4cqi, 5.75rem);
     line-height: 0.9;
     letter-spacing: -0.05em;
     white-space: normal;
@@ -801,8 +804,8 @@ h4,
 #home .hero-title .hero-line {
     display: block;
     width: max-content;
-    max-width: 100%;
     white-space: nowrap;
+    transform-origin: left top;
 }
 
 #home .hero-title .text-outline {
@@ -817,9 +820,21 @@ h4,
 @media (min-width: 640px) {
     #home .hero-title {
         font-size: clamp(2.25rem, calc((100vw - 6rem) / 11), 5.75rem);
+        font-size: clamp(2.25rem, 8.4cqi, 5.75rem);
     }
 
     #home .hero-title .text-outline {
         -webkit-text-stroke-width: 3px;
+    }
+}
+
+@media (max-width: 640px) {
+    #home .hero-actions {
+        width: 100%;
+    }
+
+    #home .hero-actions .btn-primary,
+    #home .hero-actions .btn-outline {
+        width: 100%;
     }
 }
